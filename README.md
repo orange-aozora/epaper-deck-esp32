@@ -7,6 +7,8 @@ LilyGo T5 4.7" S3（H716 / ESP32-S3-WROOM-1-N16R8）の電子ペーパーを、
 15 キー分のアイコンを電子ペーパーに表示し、タッチで押せます。
 ケース込みで 80g 台と軽いので、持ち運べる Stream Deck として作りました。
 
+使用ボード: [LILYGO H716 T5 e-Paper（千石電商）](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6KNZ)
+
 **動作確認済み（2026-12-18）**: USB の名乗りを実機に合わせた状態で、
 実際のデスクトップアプリから Stream Deck MK.2 として認識され、
 動作することを実機で確認しました。
