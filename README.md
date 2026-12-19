@@ -11,6 +11,8 @@ LilyGo T5 4.7" S3（H716 / ESP32-S3-WROOM-1-N16R8）の電子ペーパーを、
 
 作り方・経緯は Zenn の記事にまとめました: [80g台のMobile Stream Deckを作った — LilyGo T5電子ペーパー × TinyUSB HID](https://zenn.dev/orange_aozora/articles/372459358a82a7)
 
+動作の様子は YouTube の動画で見られます: [80g台のMobile Stream Deckを作った — 電子ペーパー × ESP32-S3](https://youtu.be/2jj3MGvx48c)
+
 **動作確認済み（2026-12-18）**: USB の名乗りを実機に合わせた状態で、
 実際のデスクトップアプリから Stream Deck MK.2 として認識され、
 動作することを実機で確認しました。
